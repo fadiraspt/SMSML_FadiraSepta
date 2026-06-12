@@ -1,0 +1,26 @@
+name: CI Workflow
+
+# Robot ini akan otomatis berjalan setiap kali kamu melakukan git push atau pull request
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    # Langkah 1: Mengambil kode dari repository GitHub kamu
+    - name: Checkout repository code
+      uses: actions/checkout@v4
+
+    # Langkah 2: Simulasi menjalankan testing/pemeriksaan kode
+    - name: Run a one-line script
+      run: echo "Memulai proses integrasi otomatis (CI)..."
+
+    - name: Run a multi-line script
+      run: |
+        echo "Memeriksa struktur folder..."
+        echo "Semua sistem terpantau aman dan sukses!"

@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/Fadira Septa E P/SMSML_FadiraSepta/mlruns/0/models/m-e154e971454149f9b98f312af104d09c/artifacts
+creation_timestamp: 1781246495312
+experiment_id: '0'
+last_updated_timestamp: 1781246499914
+model_id: m-e154e971454149f9b98f312af104d09c
+model_type: null
+name: best_estimator
+source_run_id: 343d4016ce974363b4bea5bc243fd647
+status: 2
+status_message: null

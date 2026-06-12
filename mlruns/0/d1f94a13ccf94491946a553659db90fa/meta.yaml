@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Fadira Septa E P/SMSML_FadiraSepta/mlruns/0/d1f94a13ccf94491946a553659db90fa/artifacts
+end_time: 1781246164836
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d1f94a13ccf94491946a553659db90fa
+run_name: Eksperimen_RF_Tuning
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781246150732
+status: 3
+tags: []
+user_id: Fadira Septa E P

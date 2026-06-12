@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/Fadira Septa E P/SMSML_FadiraSepta/mlruns/0/models/m-d8638b679e71481f93fef8ad5fffcad9/artifacts
+creation_timestamp: 1781246487781
+experiment_id: '0'
+last_updated_timestamp: 1781246495170
+model_id: m-d8638b679e71481f93fef8ad5fffcad9
+model_type: null
+name: model
+source_run_id: 343d4016ce974363b4bea5bc243fd647
+status: 2
+status_message: null

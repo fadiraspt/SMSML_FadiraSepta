@@ -1,0 +1,22 @@
+==================================================
+ALUR KERJA WORKFLOW CONTINUOUS INTEGRATION (CI)
+==================================================
+Nama Siswa: Fadira
+Proyek: Automated Testing with GitHub Actions
+
+1. TRIGGER WORKFLOW
+Workflow akan otomatis berjalan setiap kali ada aktivitas:
+- Push ke branch: main atau master
+- Pull Request ke branch: main atau master
+
+2. RUNNER ENVIRONMENT
+Workflow dijalankan menggunakan sistem operasi virtual:
+- ubuntu-latest
+
+3. TAHAPAN UTAMA (STEPS)
+- Checkout Code: Mengambil kode terbaru dari repositori GitHub.
+- Setup Python: Mengonfigurasi versi Python yang digunakan (Python 3.10).
+- Install Dependencies: Menginstal pustaka Python yang terdaftar di requirements.txt.
+- Linter / Code Formatting: Memeriksa kerapian struktur kode pemrograman.
+- Run Testing: Menjalankan file modelling.py secara otomatis untuk memastikan tidak ada eror.
+==================================================

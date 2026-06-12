@@ -1,0 +1,10 @@
+digest: 1334ca89
+name: dataset
+profile: '{"features_shape": [80, 5], "features_size": 400, "features_nbytes": 3200,
+  "targets_shape": [80], "targets_size": 80, "targets_nbytes": 640}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 5]}}]", "targets": "[{\"type\": \"tensor\",
+  \"tensor-spec\": {\"dtype\": \"float64\", \"shape\": [-1]}}]"}}'
+source: '{"tags": {"mlflow.user": "Fadira Septa E P", "mlflow.source.name": "Membangun_model/modelling_tuning.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

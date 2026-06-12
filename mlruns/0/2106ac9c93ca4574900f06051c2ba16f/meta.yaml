@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Fadira Septa E P/SMSML_FadiraSepta/mlruns/0/2106ac9c93ca4574900f06051c2ba16f/artifacts
+end_time: 1781244812523
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2106ac9c93ca4574900f06051c2ba16f
+run_name: Eksperimen_RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781244812455
+status: 4
+tags: []
+user_id: Fadira Septa E P
